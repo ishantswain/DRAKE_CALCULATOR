@@ -1,0 +1,13 @@
+print("-------DRAKE EQUATION CALCULATOR-------")
+p = float(input("WHAT PERNCETAGE OF STARS DO YOU THINK HAVE PLANETS?: "))
+n = float(input("HOW MANY PLANETS PER STAR DO YOU THINK CAN SUPPORT LIFE?: "))
+f = float(input("WHAT PERCENTAGE DO YOU THINK ACTUALLY DEVELOP LIFE?: "))
+i = float(input("WHAT PERCENTAGE OF THOSE DO YOU THINK HAVE INTELLIGENT LIFE?: "))
+c = float(input("WHAT PERCENTAGE OF THOSE DO YOU THINK CAN COMMUNICATE WITH US?: "))
+L = float(input("NUMBER OF YEARS YOU THINK CIVILIZATIONS LAST?: "))
+
+num_detectable_civilizations = 7* (p/100) * n * (f/100) * (i/100) * (c/100) * L
+
+print ("THERE ARE AN ESTIMATED", round(num_detectable_civilizations),
+       "POTENTIALLY DETECTABLE CIVILIZATIONS IN OUR GALAXY")
+
